@@ -1,0 +1,8 @@
+info
+show
+history
+print_field_ascending_price
+filter_starts_with_name A
+remove_any_by_event RockFest
+show
+history
